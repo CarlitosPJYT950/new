@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.6)  6 DEC 2026 20:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.6)  6 DEC 2026 21:21
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -135,13 +135,18 @@ l.33 ...|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|c|C|}
                                                   
 ? 
 
-Overfull \hbox (237.5987pt too wide) in paragraph at lines 4--40
+Overfull \hbox (237.5987pt too wide) in paragraph at lines 4--45
 [][]
  []
 
 
-Overfull \hbox (222.50441pt too wide) in paragraph at lines 4--40
-[] 
+Overfull \hbox (222.50441pt too wide) in paragraph at lines 4--45
+[]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--45
+
  []
 
 [1
@@ -158,14 +163,14 @@ L3 programming layer <2026-11-26>
 Here is how much of TeX's memory you used:
  2170 strings out of 467230
  40858 string characters out of 5400328
- 477435 words of memory out of 5000000
+ 478435 words of memory out of 5000000
  31738 multiletter control sequences out of 15000+600000
  631225 words of font info for 49 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  42i,6n,50p,174b,365s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/LENOVO/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm
 /cmr12.pfb>
-Output written on RSA.pdf (1 page, 20883 bytes).
+Output written on RSA.pdf (1 page, 22751 bytes).
 PDF statistics:
  11 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
