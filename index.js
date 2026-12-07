@@ -1,1 +1,1 @@
-setTimeout
+setTimeout(() => {document.write("Hello, World!");}, 5000);
