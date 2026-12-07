@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "scripts": {"test": "echo \"Error: no test specified\" && exit 1"},
   "repository": {
     "type": "git",
     "url": "git+https://github.com/CarlitosPJYT950/new.git"
@@ -14,8 +12,6 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/CarlitosPJYT950/new/issues"
-  },
+  "bugs": {"url": "https://github.com/CarlitosPJYT950/new/issues"},
   "homepage": "https://github.com/CarlitosPJYT950/new#readme"
 }
