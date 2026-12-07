@@ -5,6 +5,6 @@ const db = {
     DB_USER: "root",
     DB_PORT: 3306,
     DB_PASSWORD: "your_password",
-    DB_NAME: "your_database_name"
+    DB_NAME: "index.html"
 }
 console.log(db)
